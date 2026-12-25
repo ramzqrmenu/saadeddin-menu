@@ -1,5 +1,6 @@
 // SAADEDDIN (سعد الدين) — QR menü konsepti (v2). Gerçek zincir, resmi bağlantı yok.
-// Ürün adı, açıklama ve fiyat kaynağı: Ninja teslimat menüsü (23.12.2026). Uydurma fiyat yok; adres ve puan bilinmediği için yazılmadı.
+// Ürün adı, açıklama ve fiyat kaynağı: Ninja teslimat menüsü (23.12.2026). Uydurma fiyat yok.
+// Telefon, adres, saat ve puan: Google Maps (26.12.2026), Riyad'da en çok yorumu olan şube.
 // Logo, renk ve font: brands/saadeddin/site/ (markanın kendi sitesinden doğrulandı). Ürün görselleri: Google Flow, referans markanın kendi ürün fotoğrafları.
 // Düzen: sq/ = 600 px, sq/t/ = 320 px, hepsi aynı zemin + daire. QR menü: qr.html?b=saadeddin (sadece Arapça)
 // Ürün: [ad, fiyat, null, görsel, açıklama, kalori]
@@ -12,7 +13,7 @@ window.BRAND = {
   currency: { ar: "ر.س", symbol: "sar", decimals: 2 },
   colors: {"bg": "#fbf6ec", "fg": "#1d1d1b", "ink": "#1d1d1b", "muted": "#6b625a", "accent": "#234745", "accent2": "#fbf4e6", "line": "rgba(29,29,27,.1)"},
   fonts: {},
-  contact: {"instagram": "saadeddinpastry"},
+  contact: {"instagram": "saadeddinpastry", "phone": "+966 9200 17070", "address": {"ar": "طريق الأمير سلطان بن عبدالعزيز، السليمانية، الرياض 12343"}, "mapsUrl": "https://maps.google.com/?cid=965526298841060731", "rating": {"score": "4.3", "count": 3539}, "hours": {"ar": [["كل الأيام", "7:00 ص – 1:00 ص"]]}},
   menu: {
     "c0": [
       ["قطعة كلاود كيك شوكولا", 25.9, null, "cloud.webp", {"ar": "سبونج شوكولا، كريمة برالين بندق مع الشوكولا، كريمة فانيليا"}],
@@ -56,13 +57,13 @@ window.BRAND = {
     ]
   },
   qr: {
-    theme: "clean", defaultView: "list", hideCount: true,
+    theme: "clean", feedback: {}, defaultView: "list", hideCount: true,
     imgDir: "sq/", thumbDir: "sq/t/",
     cover: "cover-qr.webp", coverRatio: "1/1",
     logo: "site/logo.svg",
     title: {"ar": "سعد الدين"},
     subtitle: {"ar": "حلويات منذ 1919"},
-    note: {"ar": "الأسعار كما ظهرت في تطبيق نينجا للتوصيل، ديسمبر 2026، وقد تختلف في الفروع. · تصميم تجريبي غير رسمي · الصور مولّدة بالذكاء الاصطناعي"},
+    note: {"ar": "الأسعار كما ظهرت في تطبيق نينجا للتوصيل، ديسمبر 2026، وقد تختلف في الفروع. · العنوان والتقييم من خرائط Google لأحد فروع الرياض. · تصميم تجريبي غير رسمي · الصور مولّدة بالذكاء الاصطناعي"},
     cats: [
       {"ar": "قطع الكيك", "from": ["c0"], "icon": "cloud.webp"},
       {"ar": "كيك كامل", "from": ["c1"], "icon": "cstraw.webp"},
